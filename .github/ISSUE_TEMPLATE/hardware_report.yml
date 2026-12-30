@@ -1,0 +1,58 @@
+name: Hardware Test Report
+description: Report test results for an untested card variant, USB ID, or macOS 26.x build
+title: "[Hardware]: "
+labels: ["hardware-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping verify untested hardware variants and macOS 26.x builds!
+        Please omit passwords, SSIDs, BSSIDs, and personal device names.
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Build (`sw_vers`)
+      placeholder: "macOS 26.7.x (25Gxxx) x86_64"
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: WhateverAir / WhateverBT Version
+      placeholder: "v1.0.0 RELEASE (MediaTek)"
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: Card Model, Wi-Fi PCI ID & Bluetooth USB ID
+      placeholder: "AMD RZ616 — PCI 14c3:0616, USB 0489:e0e2"
+    validations:
+      required: true
+  - type: checkboxes
+    id: results
+    attributes:
+      label: What Worked on Your Machine?
+      options:
+        - label: Wi-Fi 2.4 / 5 GHz connection & normal browsing
+        - label: Dynamic country code switching
+        - label: Multi-AP roaming
+        - label: AirDrop (Mac -> iPhone / iPhone -> Mac)
+        - label: Handoff / Universal Clipboard
+        - label: Bluetooth A2DP audio
+        - label: Bluetooth HFP microphone / voice call
+        - label: Cold boot & warm reboot
+        - label: Sleep & wake recovery
+  - type: textarea
+    id: status
+    attributes:
+      label: Output of `python3 build.py status`
+      render: json
+    validations:
+      required: false
+  - type: textarea
+    id: notes
+    attributes:
+      label: Additional Notes (router/AP, speed observations, or issues)
+    validations:
+      required: false

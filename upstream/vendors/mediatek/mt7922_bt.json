@@ -1,0 +1,11 @@
+{
+  "repository": "https://gitlab.com/kernel-firmware/linux-firmware",
+  "commit": "ab4f6864c8e832a89fc6ccad43712a7749ae8542",
+  "file": "mediatek/BT_RAM_CODE_MT7922_1_1_hdr.bin",
+  "version": "20251118163447",
+  "size": 515478,
+  "sha256": "da48eb99e63b13f7630f5e3bfb542e4faf7a6c17a9671116ff0d67089ae70fee",
+  "license": "LICENCE.mediatek",
+  "license_sha256": "a90d3f66704d85889945fec5525ea77622549da83aced1aac99828383f8f1805",
+  "whence_sha256": "7dcc89480edac4673cda859a0468012cd1faee62cbb43513c6f135291ce85705"
+}

@@ -1,0 +1,82 @@
+{
+  "arch": "x86_64",
+  "build": "25G332",
+  "uuids": {
+    "com.apple.kernel": "28267FD5-3E1E-3686-8A1C-E73E2466FCFB",
+    "com.apple.iokit.IO80211Family": "4C2B4969-2B92-3646-9512-C1769BE0F9A4",
+    "com.apple.iokit.IOSkywalkFamily": "A6EDB8DB-175B-3A49-8919-5769FCDB6BED",
+    "com.apple.iokit.IONetworkingFamily": "0E40B82F-4995-3F34-9955-EC28B68057A2",
+    "com.apple.driver.corecapture": "B1C1608A-D88B-3FE8-8FBC-A5A8569550D6",
+    "com.apple.driver.AppleBCMWLANCoreMac": "0F23A1AD-AE87-36C3-BAAA-0475F512FD6C"
+  },
+  "tables": {
+    "IO80211Controller": {
+      "component": "com.apple.iokit.IO80211Family",
+      "slots": 463,
+      "sha256": "e9bbe4790fe80a58ec481c3ef77d6f421945ba579b5fbc0f21c8c2cc951c2075",
+      "anchors": {
+        "0xdc0": "__ZN17IO80211Controller16CreatePostOfficeEv"
+      },
+      "implementation": "AppleBCMWLANCore"
+    },
+    "IO80211InfraProtocol": {
+      "component": "com.apple.iokit.IO80211Family",
+      "slots": 668,
+      "sha256": "9162c2a9ad622d9c9230d44bf4093f1076a8fee70fda35f6132d352d2f8d5659",
+      "anchors": {
+        "0x5c0": "__ZN21IO80211InfraInterface5startEP9IOService",
+        "0x5c8": "__ZN21IO80211InfraInterface4stopEP9IOService",
+        "0xb18": "__ZN21IO80211InfraInterface11postMessageEjPvmb",
+        "0xe68": "__ZN21IO80211InfraInterface12setLinkStateE16IO80211LinkStatejbjj"
+      },
+      "implementation": "AppleBCMWLANSkywalkInterface"
+    },
+    "IO80211AWDLProtocol": {
+      "component": "com.apple.iokit.IO80211Family",
+      "slots": 568,
+      "sha256": "2955aa15c071860518c94ac76601b11ca748f7d0a7d7e218c06595ef1d1cca62",
+      "anchors": {
+        "0x90": "__ZN23IO80211VirtualInterface4freeEv",
+        "0x5c0": "__ZN23IO80211VirtualInterface5startEP9IOService",
+        "0x5c8": "__ZN23IO80211VirtualInterface4stopEP9IOService"
+      },
+      "implementation": "AppleBCMWLANProximityInterface"
+    },
+    "AppleBCMWLANCore": {
+      "component": "com.apple.driver.AppleBCMWLANCoreMac",
+      "slots": 635,
+      "sha256": "b1f81cc1616303a4142e85a9bf8921c74e8730b3d338e263e5bca64f1815526c",
+      "anchors": {
+        "0xc50": "__ZN16AppleBCMWLANCore19isCommandProhibitedEi",
+        "0xd80": "__ZN16AppleBCMWLANCore26getFaultReporterFromDriverEv"
+      }
+    },
+    "AppleBCMWLANInfraProtocol": {
+      "component": "com.apple.driver.AppleBCMWLANCoreMac",
+      "slots": 668,
+      "sha256": "7c869303a4c500fca18c6df67c01da3de2d049f7a0d16926134cd2c21414187e",
+      "anchors": {
+        "0x1110": "__ZN25AppleBCMWLANInfraProtocol13setCIPHER_KEYEP14apple80211_key",
+        "0x12a0": "__ZN25AppleBCMWLANInfraProtocol17setWCL_SCAN_ABORTEPv",
+        "0x12c8": "__ZN25AppleBCMWLANInfraProtocol15setWCL_SCAN_REQEP21apple80211ScanRequest"
+      }
+    },
+    "AppleBCMWLANProximityInterface": {
+      "component": "com.apple.driver.AppleBCMWLANCoreMac",
+      "slots": 571,
+      "sha256": "ee2bda5e50654d7117dd746f020faa8d3d8ad518dadf6acb938822333e4a46b5",
+      "anchors": {
+        "0xfe8": "__ZN30AppleBCMWLANProximityInterface19getAWDL_SYNC_PARAMSEP27apple80211_awdl_sync_params",
+        "0x1110": "__ZN30AppleBCMWLANProximityInterface19setAWDL_OOB_REQUESTEP27apple80211_awdl_oob_request"
+      }
+    },
+    "AppleBCMWLANSkywalkInterface": {
+      "component": "com.apple.driver.AppleBCMWLANCoreMac",
+      "slots": 669,
+      "sha256": "bb0b2748b306825289d762bb7f23104f809cdef0c0955635a3a664a6b1a94000",
+      "anchors": {
+        "0xea0": "__ZN28AppleBCMWLANSkywalkInterface13setMacAddressER12mloAddrArray"
+      }
+    }
+  }
+}

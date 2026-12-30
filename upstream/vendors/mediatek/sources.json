@@ -1,0 +1,88 @@
+{
+  "wifi": {
+    "revision": "ddead0a725dee429bfd4a07be0402c880325ae27",
+    "raw": [
+      "https://raw.githubusercontent.com/openwrt/mt76/{rev}/{path}",
+      "https://cdn.jsdelivr.net/gh/openwrt/mt76@{rev}/{path}"
+    ],
+    "files": {
+      "firmware/LICENSE": "77c0eb6b7915fdb17b328c1eff3d2074bff2025e88603ac59e01ffc07ba0b541",
+      "firmware/WIFI_MT7922_patch_mcu_1_1_hdr.bin": "7715c4f39283bc85a3d058d9cc1c587a3a3e490bd354de46c7600da0227418c2",
+      "firmware/WIFI_RAM_CODE_MT7922_1.bin": "7d23466438c540586f123b7f2a3d93a9dad2b2495ea60184b11c43f747b84088"
+    }
+  },
+  "bt": {
+    "revision": "ab4f6864c8e832a89fc6ccad43712a7749ae8542",
+    "raw": [
+      "https://gitlab.com/kernel-firmware/linux-firmware/-/raw/{rev}/{path}"
+    ],
+    "files": {
+      "LICENCE.mediatek": "a90d3f66704d85889945fec5525ea77622549da83aced1aac99828383f8f1805",
+      "WHENCE": "7dcc89480edac4673cda859a0468012cd1faee62cbb43513c6f135291ce85705",
+      "mediatek/BT_RAM_CODE_MT7922_1_1_hdr.bin": "da48eb99e63b13f7630f5e3bfb542e4faf7a6c17a9671116ff0d67089ae70fee"
+    }
+  },
+  "linux": {
+    "revision": "0c2bc7e77f8a46125d6da37a048612fe7dd4be24",
+    "raw": [
+      "https://raw.githubusercontent.com/torvalds/linux/{rev}/{path}",
+      "https://cdn.jsdelivr.net/gh/torvalds/linux@{rev}/{path}",
+      "https://kernel.googlesource.com/pub/scm/linux/kernel/git/torvalds/linux/+/{rev}/{path}?format=TEXT"
+    ],
+    "files": {
+      "LICENSES/preferred/BSD-3-Clause-Clear": "3f8a01d020e77c045e364c4681ee78c591041b7a38aa61972f689f4bc4cb5088",
+      "drivers/net/wireless/mediatek/mt76/Kconfig": "9ab15646fd8843801b4e81b5111205b491204de7678c3ae7ddb48b65b55c5a80",
+      "drivers/net/wireless/mediatek/mt76/Makefile": "a2be22e7146c6aad51b239b492697451f6bfb8335f3dee11e636c113594e15ab",
+      "drivers/net/wireless/mediatek/mt76/agg-rx.c": "8b33411be7ebdcff693358b506c2cc63607722af1e3b373248d48ee4d975ba5d",
+      "drivers/net/wireless/mediatek/mt76/channel.c": "2c12a610758b58be2f5488c5eabe0ac55fca87d135126f1c9bd607ffdf689d48",
+      "drivers/net/wireless/mediatek/mt76/debugfs.c": "f0030927698a4b6f498b98bfb98246f5d1db545edb95c23fbdcadd3c309f84cc",
+      "drivers/net/wireless/mediatek/mt76/dma.c": "e07630bbc96b237c4696186b1e9ff30776404ac32401f8566c5165c9db61458e",
+      "drivers/net/wireless/mediatek/mt76/dma.h": "a566971580c731541a3d6a9dd278033d0367cab4b8c0160cc6cc6150bd9fb1c6",
+      "drivers/net/wireless/mediatek/mt76/eeprom.c": "309a540ff156e6575a9f14f274630f55584a62857f45db15de8edeb6f4160998",
+      "drivers/net/wireless/mediatek/mt76/mac80211.c": "acb4cf72a6a93f80396c23819c594254e1dd25fdc476839f139b34f8c6e63b00",
+      "drivers/net/wireless/mediatek/mt76/mcu.c": "e0c3fc3323c0482afbd3a943676e5091e5832da4a1e2f711303183f886f4c79a",
+      "drivers/net/wireless/mediatek/mt76/mmio.c": "6e5f8bc468fa9d44cc191101e722ac3efd3f1051544797347af2eda663317d06",
+      "drivers/net/wireless/mediatek/mt76/mt76.h": "2f5bc1d6628e80c541b1ba8ac8efa0ac050a501b354bcad44243801c906464ee",
+      "drivers/net/wireless/mediatek/mt76/mt76_connac.h": "fef14ff63ab1a098b8fe90b5c2e28811cf7fcaf78a7bf5753818b05acf2414b0",
+      "drivers/net/wireless/mediatek/mt76/mt76_connac2_mac.h": "2a0a4bfe2aa5085d8976f69cbb135f0cde7b41eaa39cfbb83901ee2f30b22162",
+      "drivers/net/wireless/mediatek/mt76/mt76_connac3_mac.c": "35b486476783f35e1b3d3d8d65dd01480f52e0d6fc7b6e9002461007660c1e86",
+      "drivers/net/wireless/mediatek/mt76/mt76_connac3_mac.h": "65f970c7a5cd1868b047ce536710f0b103ea31d5f7dd7c9456b109fda204ecd2",
+      "drivers/net/wireless/mediatek/mt76/mt76_connac_mac.c": "55a495b233d183a15c65ec7acecf737ad5e4d140241dd5980da3f8bb472491a9",
+      "drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.c": "a4e13914e5a4afa1be05c3f0f2146313d39350301c07d5a4d1c9fe133bf30fc1",
+      "drivers/net/wireless/mediatek/mt76/mt76_connac_mcu.h": "505e2b6fe31c08448d777b4891bf0ab92b71144325934ddc8d2ea0abe51d9842",
+      "drivers/net/wireless/mediatek/mt76/mt7921/Kconfig": "ab1cc3122486c9e5765c7873edd6bab7ccb8470715d5c206d144d90c7322a5f3",
+      "drivers/net/wireless/mediatek/mt76/mt7921/Makefile": "d3a08e099d8cbe0729ec182860cac1caf8ce05792845f683ae4ef64660bfbab3",
+      "drivers/net/wireless/mediatek/mt76/mt7921/debugfs.c": "c63b5d5d15e8548b95948227cc60e032b030d93e7d16df0fc965fffdf2322eab",
+      "drivers/net/wireless/mediatek/mt76/mt7921/init.c": "784d38fdd6ee621fe188e7d3e5253c675f80eda8f5420af0c5e861a71bf8c3c5",
+      "drivers/net/wireless/mediatek/mt76/mt7921/mac.c": "a7b94ff06566e739eaf54c05d4c9f6a1d1d2cb11dc89f77785541d7b502310a9",
+      "drivers/net/wireless/mediatek/mt76/mt7921/main.c": "360dba4d27e8e34406ba77c3d9659b1342a2e99cab77c2916bdf1daf0547d045",
+      "drivers/net/wireless/mediatek/mt76/mt7921/mcu.c": "455f94f9a4b6e38fce843f5c1bf384c2f21985c85756729e218ef9e27268800b",
+      "drivers/net/wireless/mediatek/mt76/mt7921/mcu.h": "b5ce3ab4d77fb541b1c52f478bf0d7ed4c289daa41e72b0bc3c9105d3a9e39ca",
+      "drivers/net/wireless/mediatek/mt76/mt7921/mt7921.h": "2b109fade1380f7f21b46c26d2c1319ff458ad34d422802534afd2a9fc6bbd8f",
+      "drivers/net/wireless/mediatek/mt76/mt7921/pci.c": "35f865634615cfb8aa972ae3958810444705300c5cb531bb3a7f09e0cc32b001",
+      "drivers/net/wireless/mediatek/mt76/mt7921/pci_mac.c": "ce8252f91716df94107d4c44de164ca4546113212f1b0f346b701cd8066af695",
+      "drivers/net/wireless/mediatek/mt76/mt7921/pci_mcu.c": "3245b5e72efb6913a99a20dcaae14c5f5748fc0b2ac8f47c4b43fb17e4c0057b",
+      "drivers/net/wireless/mediatek/mt76/mt7921/regd.c": "a3fa45fc5cc7427981004602d316bf999a8bf2f939800e8ebdb09f953fd97836",
+      "drivers/net/wireless/mediatek/mt76/mt7921/regd.h": "b2ebb3f36c480488878ae3347300cbf5da197f02ddbc67ebde40c376e6ad492d",
+      "drivers/net/wireless/mediatek/mt76/mt7921/regs.h": "4a7633c0304b8db77c4fd6c5b2786dd6af08b7ae2331a8b31757b9750173cf1c",
+      "drivers/net/wireless/mediatek/mt76/mt792x.h": "e9f2f879409a016def487b2a175dd55d830a2ef987a1d082de4525211705e9dc",
+      "drivers/net/wireless/mediatek/mt76/mt792x_acpi_sar.h": "63da29d34497ce6b7df7c512101ddc47bb3a8966466b5df7a21b3341f621f71a",
+      "drivers/net/wireless/mediatek/mt76/mt792x_core.c": "e543c4d91b416866c9b5dd83b7a2ba9cf93573ddf8711d29d9ba90b68997ed1a",
+      "drivers/net/wireless/mediatek/mt76/mt792x_debugfs.c": "fdcc4a1073249ba8ba814da844e3e6c8cdd3b52ea7ea4833705a52499cda1d17",
+      "drivers/net/wireless/mediatek/mt76/mt792x_dma.c": "8c017d74ba5890665b4f38ad694d9dcde5c680b4683b0d07fbfce61b4a98098e",
+      "drivers/net/wireless/mediatek/mt76/mt792x_mac.c": "845cc747aa4d5f293132988a98eaba69f441156896e199d082e4f8ab9c94f1b5",
+      "drivers/net/wireless/mediatek/mt76/mt792x_regs.h": "6c3d946ff97e6952d8ff702cc0f74c6cc77f64c2e04129d1fdd2ed0024869557",
+      "drivers/net/wireless/mediatek/mt76/mt792x_trace.c": "51ed221c69360dba08dd2bad1ee55bdce8a63f35d7b0597e601de98c688a542e",
+      "drivers/net/wireless/mediatek/mt76/mt792x_trace.h": "aa0be46aba529442ee69e9babff2a3447ab426c587978c358085e574894822e8",
+      "drivers/net/wireless/mediatek/mt76/pci.c": "279dc1beb4f7ddaa242bbd2ce0dc642d5b618b669c142de754fbad42146f24fe",
+      "drivers/net/wireless/mediatek/mt76/scan.c": "86255c77ef6143b789be2bb0ef1cc187cc95e214dae2e41dff21a1870cf83d48",
+      "drivers/net/wireless/mediatek/mt76/testmode.h": "bba73a5836668577b036fab693b77cadb17185adb503522dae7602e50e3e53ba",
+      "drivers/net/wireless/mediatek/mt76/trace.c": "17648d4e38c69263a589487236a4575e576d66ab1519bb0046666c8119571b78",
+      "drivers/net/wireless/mediatek/mt76/trace.h": "cfcb8fd3b53657cd638e63709fa69bf28453113d979065094316f3f70f8c96e0",
+      "drivers/net/wireless/mediatek/mt76/tx.c": "44a129d2a10891cbcff1a681d806a69a78c19bbf9c1dcf05bf59c5a4525af07f",
+      "drivers/net/wireless/mediatek/mt76/util.c": "9d0a6a93f4b4835e1cacaa4261345eafef5fe1813a138925ba95cc6d0899caf4",
+      "drivers/net/wireless/mediatek/mt76/util.h": "dba70f715637a146b3472ef01846eb5d170f48e0e1d539934377849c836c4c63",
+      "drivers/net/wireless/mediatek/mt76/wed.c": "bec3bfaf83590c4b4a0d0ee148f08d29c2817826f64e5dcea7581a3d8378350a"
+    }
+  }
+}

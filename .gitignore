@@ -1,0 +1,94 @@
+# Build outputs, kexts, and release artifacts
+/build/
+/dist/
+*.kext/
+*.dSYM/
+*.zip
+*.tar.gz
+*.tgz
+/SHA256SUMS.txt
+
+# C / C++ / Clang / LLVM build and coverage artifacts
+*.o
+*.obj
+*.a
+*.dylib
+*.so
+*.d
+*.dep
+*.pch
+*.gch
+*.pcm
+*.bc
+*.ll
+*.gcda
+*.gcno
+*.gcov
+*.profraw
+*.profdata
+compile_commands.json
+.cache/
+
+# Rust / Cargo
+target/
+**/*.rs.bk
+
+# Python and test runners
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# macOS and Xcode
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+*.xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+DerivedData/
+
+# Upstream firmware blobs (fetched at build time, never committed)
+*.bin
+*.fw
+
+# Local EFI backups, logs, panic reports, and wireless captures
+/EFI/
+config.plist
+*.log
+*.panic
+*.ips
+*.pcap
+*.pcapng
+*.cap
+
+# Temporary, backup, and local environment files
+*.tmp
+*.bak
+*.orig
+*.rej
+*~
+.env
+.env.*
+
+# Editors, IDEs, and local assistant settings
+.vscode/
+.idea/
+.zed/
+*.code-workspace
+*.swp
+*.swo
+.claude/settings.local.json
+.codex/
+.cursor/

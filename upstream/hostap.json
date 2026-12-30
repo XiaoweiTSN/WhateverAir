@@ -1,0 +1,18 @@
+{
+  "source": "https://git.w1.fi/hostap.git",
+  "revision": "ad351ddd9870270b1e4f5b522cc1c9895a4e56c1",
+  "usage": "Host loopback tests verify supplicant and AP interoperability; kernel builds compile only pinned SHA-1, HMAC, PBKDF2, AES-unwrap, and CCMP primitives while AP and wlantest remain host-only",
+  "license_path": "README",
+  "sources": {
+    "src/ap": ["wpa_auth", "wpa_auth_ie", "pmksa_cache_auth"],
+    "src/rsn_supp": ["wpa", "wpa_ie", "pmksa_cache"],
+    "src/common": ["wpa_common", "ieee802_11_common"],
+    "src/utils": ["common", "os_unix", "eloop", "wpabuf", "wpa_debug"],
+    "src/crypto": ["aes-internal", "aes-internal-enc", "aes-internal-dec", "aes-unwrap",
+                   "aes-wrap", "aes-omac1", "aes-encblock", "sha1", "sha1-prf", "sha1-internal",
+                   "sha256", "sha256-prf", "sha256-internal", "md5", "md5-internal"]
+  },
+  "defines": ["CONFIG_NO_RANDOM_POOL", "CONFIG_NO_RADIUS", "CONFIG_NO_TKIP", "CONFIG_NO_RC4",
+              "CONFIG_CRYPTO_INTERNAL", "CONFIG_SHA256", "CONFIG_NO_STDOUT_DEBUG",
+              "CONFIG_NO_WPA_MSG", "CONFIG_NO_HOSTAPD_LOGGER"]
+}

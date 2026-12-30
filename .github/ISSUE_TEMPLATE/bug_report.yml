@@ -1,0 +1,64 @@
+name: Bug Report
+description: Report a Wi-Fi, AWDL, Bluetooth, boot, or sleep/wake issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please read `docs/DEBUGGING.md` (or `docs/DEBUGGING.zh-CN.md`) first.
+        Never paste Wi-Fi passwords, personal SSIDs/BSSIDs, serial numbers, or private network details.
+  - type: input
+    id: macos
+    attributes:
+      label: macOS Version & Build (`sw_vers`)
+      placeholder: "macOS 26.7.2 (25G332) x86_64"
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: WhateverAir / WhateverBT Release & Build Type
+      placeholder: "v1.0.0 DEBUG (MediaTek)"
+    validations:
+      required: true
+  - type: input
+    id: hardware
+    attributes:
+      label: Hardware IDs (Wi-Fi PCI ID, BT USB ID, Platform/CPU)
+      placeholder: "Wi-Fi 14c3:7922, BT 0e8d:7922, AMD/Intel motherboard"
+    validations:
+      required: true
+  - type: checkboxes
+    id: prechecks
+    attributes:
+      label: Pre-flight Checks
+      options:
+        - label: Removed OCLP Modern Wireless root patches and conflicting Wi-Fi/BT kexts (AirportItlwm, itlwm, IntelBluetoothFirmware, BlueToolFixup, etc.)
+          required: true
+        - label: Removed legacy wireless/BT boot-args (bt_pcie_srs, bt-transport-override, -btleadv, etc.)
+          required: true
+        - label: Lilu.kext is loaded before WhateverBT in OpenCore Kernel -> Add
+          required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened & how to reproduce
+      description: Mention whether this happens on cold boot, warm reboot, sleep/wake, roaming, AirDrop, or Bluetooth calls.
+    validations:
+      required: true
+  - type: textarea
+    id: status
+    attributes:
+      label: Sanitized `python3 build.py status` Output (preferably with DEBUG kexts)
+      render: json
+    validations:
+      required: false
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant Kernel Logs or Panic Backtrace (optional)
+      description: Paste only sanitized WhateverAir/WhateverBT log excerpts or panic stack traces.
+      render: text
+    validations:
+      required: false

@@ -1,0 +1,38 @@
+{
+  "source": "https://github.com/torvalds/linux.git",
+  "path": "drivers/net/wireless/mediatek/mt76",
+  "revision": "0c2bc7e77f8a46125d6da37a048612fe7dd4be24",
+  "config_on": ["PCI", "MT76_CORE", "MT76_CONNAC_LIB", "MT792x_LIB", "MT7921_COMMON", "MT7921E"],
+  "config_off": ["MT76_NPU", "ACPI", "NL80211_TESTMODE", "MT7921S", "MT7921U"],
+  "groups": {
+    "platform": ["mmio.c", "util.c", "dma.c", "pci.c", "mt792x_dma.c", "mt7921/pci.c"],
+    "commands": ["mcu.c", "eeprom.c", "mt76_connac_mcu.c", "mt7921/mcu.c", "mt7921/pci_mcu.c"],
+    "lifecycle": ["mt792x_core.c", "mt7921/init.c", "mt7921/main.c", "mt7921/regd.c"],
+    "data": ["tx.c", "agg-rx.c", "mt76_connac_mac.c", "mt792x_mac.c", "mt7921/mac.c", "mt7921/pci_mac.c"],
+    "review_only": ["mac80211.c", "channel.c", "scan.c", "mt76_connac3_mac.c", "wed.c", "trace.c",
+                    "debugfs.c", "mt792x_debugfs.c", "mt792x_trace.c", "mt7921/debugfs.c"]
+  },
+  "headers": ["mt792x_regs.h", "mt7921/regs.h", "mt76_connac2_mac.h"],
+  "slices": {
+    "mt76_connac.h": [[23, 23]],
+    "mt76_connac_mcu.h": [[907, 909], [1218, 1218], [1222, 1222], [1240, 1242], [1384, 1411], [1564, 1660]],
+    "mt76_connac_mcu.c": [[1808, 1912], [1915, 1937]]
+  },
+  "firmware": {
+    "source": "https://github.com/openwrt/mt76.git",
+    "revision": "ddead0a725dee429bfd4a07be0402c880325ae27",
+    "license_path": "firmware/LICENSE",
+    "files": [
+      {
+        "path": "firmware/WIFI_MT7922_patch_mcu_1_1_hdr.bin",
+        "size": 137632,
+        "sha256": "7715c4f39283bc85a3d058d9cc1c587a3a3e490bd354de46c7600da0227418c2"
+      },
+      {
+        "path": "firmware/WIFI_RAM_CODE_MT7922_1.bin",
+        "size": 1018692,
+        "sha256": "7d23466438c540586f123b7f2a3d93a9dad2b2495ea60184b11c43f747b84088"
+      }
+    ]
+  }
+}
